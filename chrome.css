@@ -11,24 +11,45 @@
 	--better-findbar-box-shadow: 0 5px 10px #00000080;
 }
 
-/* Custom background */
+/* Custom background (light theme) */
 @media (-moz-bool-pref: "theme-better_find_bar-enable_custom_background") {
 	:root {
 		--better-findbar-background-color: var(--theme-better_find_bar-custom_background);
 	}
 }
 
-/* Custom text color */
+/* Custom background (dark theme) */
+@media (-moz-bool-pref: "theme-better_find_bar-enable_custom_background") and (prefers-color-scheme: dark) {
+	:root {
+		--better-findbar-background-color: var(--theme-better_find_bar-custom_background_dark);
+	}
+}
+
+/* Custom text color (light theme) */
 @media (-moz-bool-pref: "theme-better_find_bar-enable_custom_text_color") {
 	:root {
 		--better-findbar-text-color: var(--theme-better_find_bar-custom_text_color);
 	}
 }
 
-/* Custom box shadow */
+/* Custom text color (dark theme) */
+@media (-moz-bool-pref: "theme-better_find_bar-enable_custom_text_color") and (prefers-color-scheme: dark) {
+	:root {
+		--better-findbar-text-color: var(--theme-better_find_bar-custom_text_color_dark);
+	}
+}
+
+/* Custom box shadow (light theme) */
 @media (-moz-bool-pref: "theme-better_find_bar-enable_custom_box_shadow") {
 	:root {
 		--better-findbar-box-shadow: var(--theme-better_find_bar-custom_box_shadow);
+	}
+}
+
+/* Custom box shadow (dark theme) */
+@media (-moz-bool-pref: "theme-better_find_bar-enable_custom_box_shadow") and (prefers-color-scheme: dark) {
+	:root {
+		--better-findbar-box-shadow: var(--theme-better_find_bar-custom_box_shadow_dark);
 	}
 }
 

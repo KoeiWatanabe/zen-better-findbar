@@ -7,7 +7,14 @@
 	},
 	{
 		"property": "theme.better_find_bar.custom_background",
-		"label": "Custom background HEX color",
+		"label": "Custom background HEX color (light theme)",
+		"type": "string",
+		"defaultValue": "#f5f5f5",
+		"placeholder": "#f5f5f5"
+	},
+	{
+		"property": "theme.better_find_bar.custom_background_dark",
+		"label": "Custom background HEX color (dark theme)",
 		"type": "string",
 		"defaultValue": "#112233",
 		"placeholder": "#112233"
@@ -26,7 +33,14 @@
 	},
 	{
 		"property": "theme.better_find_bar.custom_text_color",
-		"label": "Custom text HEX color",
+		"label": "Custom text HEX color (light theme)",
+		"type": "string",
+		"defaultValue": "#000000",
+		"placeholder": "#000000"
+	},
+	{
+		"property": "theme.better_find_bar.custom_text_color_dark",
+		"label": "Custom text HEX color (dark theme)",
 		"type": "string",
 		"defaultValue": "#ffffff",
 		"placeholder": "#ffffff"
@@ -39,7 +53,14 @@
 	},
 	{
 		"property": "theme.better_find_bar.custom_box_shadow",
-		"label": "Custom box shadow (full CSS box-shadow value)",
+		"label": "Custom box shadow (light theme, full CSS box-shadow value)",
+		"type": "string",
+		"defaultValue": "0 5px 10px rgba(0,0,0,0.25)",
+		"placeholder": "0 5px 10px rgba(0,0,0,0.25)"
+	},
+	{
+		"property": "theme.better_find_bar.custom_box_shadow_dark",
+		"label": "Custom box shadow (dark theme, full CSS box-shadow value)",
 		"type": "string",
 		"defaultValue": "0 5px 10px rgba(0,0,0,0.5)",
 		"placeholder": "0 5px 10px rgba(0,0,0,0.5)"
