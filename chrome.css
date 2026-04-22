@@ -6,7 +6,7 @@
 	--better-findbar-position-bottom: 15px;
 	--better-findbar-position-left: 50%;
 	--better-findbar-position-right: auto;
-	--better-findbar-background-color: var(--zen-colors-primary);
+	--better-findbar-background-color: var(--toolbar-bgcolor);
 	--better-findbar-text-color: var(--toolbar-color);
 	--better-findbar-box-shadow: 0 5px 10px #00000080;
 }
