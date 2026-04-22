@@ -39,17 +39,10 @@
 	}
 }
 
-/* Custom box shadow (light theme) */
+/* Custom box shadow */
 @media (-moz-bool-pref: "theme-better_find_bar-enable_custom_box_shadow") {
 	:root {
 		--better-findbar-box-shadow: var(--theme-better_find_bar-custom_box_shadow);
-	}
-}
-
-/* Custom box shadow (dark theme) */
-@media (-moz-bool-pref: "theme-better_find_bar-enable_custom_box_shadow") and (prefers-color-scheme: dark) {
-	:root {
-		--better-findbar-box-shadow: var(--theme-better_find_bar-custom_box_shadow_dark);
 	}
 }
 
